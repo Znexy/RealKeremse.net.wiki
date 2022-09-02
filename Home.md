@@ -1,1 +1,1 @@
-Welcome to the RealKeremse.net wiki!
+RealKeremse Komutlar Kategorisine Hoş Geldin
